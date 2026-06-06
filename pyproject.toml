@@ -1,0 +1,27 @@
+[project]
+name = "circuit-sage"
+version = "0.1.0"
+description = "CircuitSage is a multi-agent PCB analysis system that parses KiCad files, coordinates specialist AI reviewers, validates findings, and generates professional reliability reports."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "colorama>=0.4.6",
+    "crewai[tools]>=0.80.0",
+    "litellm>=1.83.14",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.0",
+    "sexpdata>=1.0.2",
+]
+
+[project.scripts]
+circuit-sage = "kicad_agent.cli:main"
+kicad-agent = "kicad_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["kicad_agent", "kicad_agent.*"]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=9.0.3",
+]

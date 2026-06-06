@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[oc]
+*.pyd
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# uv
+.uv/
+.uv-cache*/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Runtime outputs (generated per run)
+runs/
+runs_old/
+run_output.txt
+*.log
+
+# API job storage
+jobs/
+
+# Docker
+.dockerignore
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+.claude/
+.openclaude/
+*.swp
+*.swo
+
+# Temp / backup
+*.tmp
+*.bak
+*.orig
+
+# Sample repos (large, not committed)
+sample_repos/
